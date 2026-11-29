@@ -53,14 +53,16 @@
   "title": "The Magpie",
   "artist": "Claude Monet",
   "year": "1868–69",
-  "note": "Musée d'Orsay"
+  "note": "Musée d'Orsay",
+  "season": "all"
  },
  {
   "file": "art/winter-harmony.jpg",
   "title": "Winter Harmony",
   "artist": "John Henry Twachtman",
   "year": "c. 1890–1900",
-  "note": "Born in Cincinnati · National Gallery of Art"
+  "note": "Born in Cincinnati · National Gallery of Art",
+  "season": "all"
  },
  {
   "file": "art/rainbow.jpg",
@@ -103,5 +105,173 @@
   "artist": "Childe Hassam",
   "year": "1891",
   "note": "National Gallery of Art"
+ },
+ {
+  "file": "art/snow-argenteuil.jpg",
+  "title": "Snow at Argenteuil",
+  "artist": "Claude Monet",
+  "year": "1874–75",
+  "note": "",
+  "season": "holiday"
+ },
+ {
+  "file": "art/lavacourt-snow.jpg",
+  "title": "Lavacourt: Sunshine and Snow",
+  "artist": "Claude Monet",
+  "year": "1879–80",
+  "note": "National Gallery, London",
+  "season": "holiday"
+ },
+ {
+  "file": "art/sandvika.jpg",
+  "title": "Sandvika, Norway",
+  "artist": "Claude Monet",
+  "year": "1895",
+  "note": "",
+  "season": "holiday"
+ },
+ {
+  "file": "art/avercamp-skaters.jpg",
+  "title": "Winter Landscape with Ice Skaters",
+  "artist": "Hendrick Avercamp",
+  "year": "c. 1608",
+  "note": "Rijksmuseum",
+  "season": "holiday"
+ },
+ {
+  "file": "art/winter-in-the-country.jpg",
+  "title": "Winter in the Country",
+  "artist": "George Henry Durrie",
+  "year": "",
+  "note": "",
+  "season": "holiday"
+ },
+ {
+  "file": "art/farmyard-in-winter.jpg",
+  "title": "Farmyard in Winter",
+  "artist": "George Henry Durrie",
+  "year": "1858",
+  "note": "",
+  "season": "holiday"
+ },
+ {
+  "file": "art/larsson-christmas-eve.jpg",
+  "title": "Christmas Eve",
+  "artist": "Carl Larsson",
+  "year": "1904",
+  "note": "",
+  "season": "holiday"
+ },
+ {
+  "file": "art/louveciennes-snow.jpg",
+  "title": "Road to Versailles, Louveciennes, Snow Effect",
+  "artist": "Camille Pissarro",
+  "year": "1872",
+  "note": "",
+  "season": "holiday"
+ },
+ {
+  "file": "art/boston-common.jpg",
+  "title": "Boston Common at Twilight",
+  "artist": "Childe Hassam",
+  "year": "1885–86",
+  "note": "Museum of Fine Arts, Boston",
+  "season": "holiday"
+ },
+ {
+  "file": "art/twachtman-snow-scene.jpg",
+  "title": "Snow Scene",
+  "artist": "John Henry Twachtman",
+  "year": "",
+  "note": "Born in Cincinnati",
+  "season": "holiday"
+ },
+ {
+  "file": "art/hunters-in-the-snow.jpg",
+  "title": "Hunters in the Snow",
+  "artist": "Pieter Bruegel the Elder",
+  "year": "1565",
+  "note": "Kunsthistorisches Museum",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-pinecone-ornaments.jpg",
+  "title": "Christmas ornaments on a tree",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-red-gold-ornaments.jpg",
+  "title": "Red and gold ornaments on a Christmas tree",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-christmas-lights.jpg",
+  "title": "Christmas lights and lamps",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-snowy-cabin.jpg",
+  "title": "Cabin in a winter wonderland",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-candles.jpg",
+  "title": "Home at winter",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-snowy-treetops.jpg",
+  "title": "Snow-covered trees",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-frozen-forest.jpg",
+  "title": "Frozen winter forest",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-winter-town.jpg",
+  "title": "Winter town",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-capitol-tree.jpg",
+  "title": "2022 U.S. Capitol Christmas Tree",
+  "artist": "Photograph",
+  "year": "2022",
+  "note": "Public domain, Architect of the Capitol via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-horse-snow.jpg",
+  "title": "Horse in the falling snow",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
  }
 ]
