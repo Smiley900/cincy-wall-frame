@@ -146,6 +146,26 @@
   },
   "the carnegie|lydia smith: artist talk on cyclorama": {
    "cat": "art"
+  },
+  "hilton cincinnati airport|ultimate holiday craft expo": {
+   "cat": "holiday"
+  },
+  "national underground railroad freedom center|indigenous foods and foodways": {
+   "cat": "other"
+  },
+  "german heritage museum|st. nikolaus fest": {
+   "cat": "holiday"
+  },
+  "village players of fort thomas|reina deer and the humbugs": {
+   "cat": "theater"
+  },
+  "tom & janis kelley family theater|the cmo presents: ring in the holidays": {
+   "show": true,
+   "cat": "music"
+  },
+  "mansion hill sanctuary|charlie brown christmas concert": {
+   "show": true,
+   "cat": "music"
   }
  }
 }
