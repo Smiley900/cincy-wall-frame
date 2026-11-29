@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Cincy Wall Frame</title>
 <style>
-:root{color-scheme:dark;--bg:#0e0c0a;--matte:#17130f;--panel:#1e1913;--card:#251f18;--card2:#2c251c;--line:#3a3127;--ink:#f2e9dc;--ink2:#c4b6a3;--ink3:#8f816f;--amber:#d9a35b;--sage:#93ab8c;--rose:#cf8f7c;--sky:#8fb1c9;--plum:#b39ac4;--pad:max(16px,env(safe-area-inset-left));--padr:max(16px,env(safe-area-inset-right))}
+:root{color-scheme:dark;--bg:#0e0c0a;--matte:#2b241c;--panel:#3d3328;--card:#443a2e;--card2:#524637;--line:#665846;--ink:#fffaf2;--ink2:#eadfce;--ink3:#bfb19d;--amber:#f2b866;--sage:#aecaa5;--rose:#eba894;--sky:#a9cce4;--plum:#cfb7e0;--pad:max(16px,env(safe-area-inset-left));--padr:max(16px,env(safe-area-inset-right))}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hidden}
 body{font-family:"Figtree",system-ui,sans-serif;font-size:18px;line-height:1.35;user-select:none;-webkit-user-select:none}
@@ -13,7 +13,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .layer{position:fixed;inset:0;transition:opacity 1.2s ease}
 .hidden{opacity:0;pointer-events:none}
 /* painting mode */
-#paint{background:var(--matte);cursor:pointer}
+#paint{background:#17130f;cursor:pointer}
 #paint .art{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 3s ease,filter 3s ease}
 #paint .art.on{opacity:1}
 /* browse */
@@ -185,7 +185,7 @@ main{flex:1;overflow-y:auto;padding:0 var(--padr) 28px var(--pad);-webkit-overfl
 <script>
 function startFrame(){
 "use strict";
-var CONFIG={rotateMinutes:5,idleSeconds:90,nightStart:23,nightEnd:7,eveningStart:19,dayDim:1,eveningDim:0.6,peekSeconds:60,tz:"America/New_York",lat:39.1031,lon:-84.512,weatherMinutes:15,weatherTapSeconds:120,dayWarmth:0,eveningWarmth:0.18};
+var CONFIG={rotateMinutes:5,idleSeconds:90,nightStart:23,nightEnd:7,eveningStart:19,dayDim:1,eveningDim:0.6,peekSeconds:60,tz:"America/New_York",lat:39.1031,lon:-84.512,weatherMinutes:15,weatherTapSeconds:120,dayWarmth:0,eveningWarmth:0.18,holidayStart:"11-25",holidayEnd:"01-01",browseBrightness:255};
 var DATA=window.__FRAME_DATA__;
 var $=function(id){return document.getElementById(id)};
 var CAT={music:["Music","var(--amber)"],holiday:["Holiday","var(--rose)"],theater:["Theater","var(--plum)"],comedy:["Comedy","var(--plum)"],family:["Family","var(--sage)"],art:["Art","var(--sky)"],film:["Film","var(--sky)"],other:["Other","var(--ink3)"]};
@@ -201,7 +201,10 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 
 /* ---------- modes ---------- */
 var mode="paint",idleT=null,peek=false;
-function show(m){if(m!=="browse"&&typeof pageStale!=="undefined"&&pageStale){location.reload();return}mode=m;["paint","browse","night"].forEach(function(id){var el=$(id),on=id===m;el.classList.toggle("hidden",!on);el.setAttribute("aria-hidden",on?"false":"true")});
+/* Where the kiosk app lets the page set the backlight (Fully Kiosk PLUS with its JavaScript Interface on), browse mode runs at browseBrightness and the picture goes back to the level the frame was set to. Otherwise this does nothing. */
+var baseBright=null;try{if(window.fully&&fully.getScreenBrightness){baseBright=+fully.getScreenBrightness();if(!(baseBright>0))baseBright=null}}catch(e){}
+function backlight(m){try{if(baseBright!==null&&fully.setScreenBrightness)fully.setScreenBrightness(m==="browse"?Math.max(baseBright,CONFIG.browseBrightness):baseBright)}catch(e){}}
+function show(m){if(m!=="browse"&&typeof pageStale!=="undefined"&&pageStale){location.reload();return}mode=m;backlight(m);["paint","browse","night"].forEach(function(id){var el=$(id),on=id===m;el.classList.toggle("hidden",!on);el.setAttribute("aria-hidden",on?"false":"true")});
   qrClose();if(m==="browse"){moreDay=null;searchOn=false;syncBar();render();$("list").scrollTop=0;wxMaybe(CONFIG.weatherTapSeconds)}armIdle()}
 function isNight(n){return n.h>=CONFIG.nightStart||n.h<CONFIG.nightEnd}
 function armIdle(){clearTimeout(idleT);if(mode!=="browse")return;
@@ -216,7 +219,10 @@ $("toPaint").addEventListener("click",function(e){e.stopPropagation();show(isNig
 $("night").addEventListener("click",function(){peek=true;show("browse")});
 
 /* ---------- painting ---------- */
-var arts=DATA.art||[],ai=Math.floor(Math.random()*Math.max(1,arts.length)),slot=0;
+/* Pictures marked season:"holiday" show only from holidayStart to holidayEnd (month-day, every year); unmarked ones only outside it; season:"all" in both. */
+function isHoliday(n){var md=n.iso.slice(5);return md>=CONFIG.holidayStart||md<=CONFIG.holidayEnd}
+function pickArts(){var hol=isHoliday(now()),all=DATA.art||[];var set=all.filter(function(a){return a.season==="all"||(a.season==="holiday")===hol});artSeason=hol;return set.length?set:all}
+var artSeason=null,arts=pickArts(),ai=Math.floor(Math.random()*Math.max(1,arts.length)),slot=0;
 function dimLevel(n){return n.h>=CONFIG.eveningStart||n.h<CONFIG.nightEnd?CONFIG.eveningDim:CONFIG.dayDim}
 function paintNext(){if(!arts.length)return;var a=arts[ai%arts.length];ai++;
   var els=document.querySelectorAll("#paint .art"),el=els[slot],other=els[1-slot];slot=1-slot;
@@ -230,6 +236,7 @@ function tick(){var n=now();
   $("bdate").textContent=clock(n)+(n.h<12?" AM":" PM");
   if(isNight(n)&&mode==="paint")show("night");
   if(!isNight(n)&&mode==="night")show("paint");
+  if(isHoliday(n)!==artSeason){arts=pickArts();ai=Math.floor(Math.random()*Math.max(1,arts.length));paintNext()}
   applyDim()}
 function wxFresh(w){return!!(w&&w.now&&w.updated&&(Date.now()-Date.parse(w.updated))<3*3600000)}
 function todayWx(iso){var d=(DATA.weather&&DATA.weather.days)||[];for(var i=0;i<d.length;i++)if(d[i].date===iso)return d[i];return null}
@@ -356,7 +363,7 @@ function nowChip(){var n=now(),w=DATA.weather,t=todayWx(n.iso),fresh=wxFresh(w);
 
 /* ---------- fresh data ---------- */
 function refresh(){if(!window.fetch)return;fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){
-  if(d&&d.events&&d.version&&d.version>DATA.version){var lw=DATA.weather&&DATA.weather.live?DATA.weather:null;DATA=d;if(lw)DATA.weather=lw;arts=d.art||arts;try{localStorage.setItem("cincy-frame-data",JSON.stringify(d))}catch(e){}if(mode==="browse")render();nowChip();tick()}}).catch(function(){})}
+  if(d&&d.events&&d.version&&d.version>DATA.version){var lw=DATA.weather&&DATA.weather.live?DATA.weather:null;DATA=d;if(lw)DATA.weather=lw;arts=pickArts();try{localStorage.setItem("cincy-frame-data",JSON.stringify(d))}catch(e){}if(mode==="browse")render();nowChip();tick()}}).catch(function(){})}
 setInterval(refresh,30*60000);setTimeout(refresh,4000);
 
 /* ---------- live weather (Open-Meteo, asked for directly by this screen) ---------- */
