@@ -235,22 +235,6 @@
   "season": "holiday"
  },
  {
-  "file": "art/photo-snowy-treetops.jpg",
-  "title": "Snow-covered trees",
-  "artist": "Photograph",
-  "year": "",
-  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
-  "season": "holiday"
- },
- {
-  "file": "art/photo-frozen-forest.jpg",
-  "title": "Frozen winter forest",
-  "artist": "Photograph",
-  "year": "",
-  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
-  "season": "holiday"
- },
- {
   "file": "art/photo-winter-town.jpg",
   "title": "Winter town",
   "artist": "Photograph",
@@ -272,6 +256,78 @@
   "artist": "Photograph",
   "year": "",
   "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-red-ornament-fudge.jpg",
+  "title": "Christmas cookies",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-piano-tree.jpg",
+  "title": "Christmas piano",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-tree-lot.jpg",
+  "title": "Beaulieu Christmas trees",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-snowmen.jpg",
+  "title": "Snowmen at Christmas",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-joy-gift.jpg",
+  "title": "Christmastime traditions",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), Unsplash via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-capitol-tree-2021.jpg",
+  "title": "2021 U.S. Capitol Christmas Tree",
+  "artist": "Photograph",
+  "year": "2021",
+  "note": "Public domain, Architect of the Capitol via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-market-breitscheidplatz.jpg",
+  "title": "Christmas market, Breitscheidplatz, Berlin",
+  "artist": "Photograph",
+  "year": "2025",
+  "note": "Public domain (CC0), via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-market-schlossplatz.jpg",
+  "title": "Christmas market, Schloßplatz, Berlin",
+  "artist": "Photograph",
+  "year": "2025",
+  "note": "Public domain (CC0), via Wikimedia Commons",
+  "season": "holiday"
+ },
+ {
+  "file": "art/photo-blue-ornaments.jpg",
+  "title": "Christmas decorations with blue glass ornaments",
+  "artist": "Photograph",
+  "year": "",
+  "note": "Public domain (CC0), via Wikimedia Commons",
   "season": "holiday"
  }
 ]
