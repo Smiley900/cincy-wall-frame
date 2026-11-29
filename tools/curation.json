@@ -119,6 +119,7 @@
    "cat": "holiday"
   },
   "the drama workshop|the game’s afoot by ken ludwig": {
+   "show": true,
    "cat": "theater"
   },
   "cincinnati observatory|family astronomy night": {
@@ -166,6 +167,10 @@
   "mansion hill sanctuary|charlie brown christmas concert": {
    "show": true,
    "cat": "music"
+  },
+  "northminster church|christmas concert": {
+   "show": true,
+   "cat": "holiday"
   }
  }
 }
