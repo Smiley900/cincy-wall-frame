@@ -84,7 +84,8 @@
    "cat": "art"
   },
   "center for addiction treatment|on the front lines cincinnati monthly s.w.a.p. (socials with a purpose)": {
-   "cat": "other"
+   "cat": "other",
+   "show": false
   },
   "joseph-beth cincinnati|sheila williams in conversation with michelle hopkins discussing and signing daughters of the wind": {
    "cat": "other"
@@ -155,7 +156,8 @@
    "cat": "other"
   },
   "german heritage museum|st. nikolaus fest": {
-   "cat": "holiday"
+   "cat": "holiday",
+   "show": true
   },
   "village players of fort thomas|reina deer and the humbugs": {
    "cat": "theater"
@@ -171,6 +173,20 @@
   "northminster church|christmas concert": {
    "show": true,
    "cat": "holiday"
+  },
+  "knowledge bar and social room|a spirited holiday cocktail class": {
+   "show": false,
+   "cat": "other"
+  },
+  "the green door|mutuals presents open decks": {
+   "show": false
+  },
+  "swell art cafe|coffee with boris oicherman at swell": {
+   "cat": "art"
+  },
+  "taft museum of art|drop-in tours - edie mckee harper: modernist": {
+   "show": false,
+   "cat": "art"
   }
  }
 }
