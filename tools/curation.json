@@ -187,6 +187,9 @@
   "taft museum of art|drop-in tours - edie mckee harper: modernist": {
    "show": false,
    "cat": "art"
+  },
+  "pique gallery|jessica fogle: test patterns opening reception": {
+   "cat": "art"
   }
  }
 }
