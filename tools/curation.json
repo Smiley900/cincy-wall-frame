@@ -190,6 +190,56 @@
   },
   "pique gallery|jessica fogle: test patterns opening reception": {
    "cat": "art"
+  },
+  "the mercantile library|poet laureate office hours with richard hague": {
+   "show": false
+  },
+  "fountain square|santacon boiler room with dj queen celine": {
+   "show": false
+  },
+  "taft theatre|paula poundstone": {
+   "cat": "comedy"
+  },
+  "memorial hall|the nightmare before christmas film screening with live musical performance": {
+   "cat": "film"
+  },
+  "memorial hall otr|the nightmare before christmas film screening with live musical performance": {
+   "cat": "film"
+  },
+  "elm street plaza|midwestern lesbian presents sapphic skates": {
+   "cat": "other"
+  },
+  "knowledge bar and social room|the magic of johnny's toys - talks & tonics": {
+   "cat": "other"
+  },
+  "wolff planetarium|holiday skies - planetarium show": {
+   "cat": "family"
+  },
+  "swell art cafe|coffee with boris oicherman": {
+   "cat": "other"
+  },
+  "valley vineyards|comedy off the vine": {
+   "cat": "comedy"
+  },
+  "contemporary arts center|thursday art play: holiday gifts": {
+   "show": false
+  },
+  "contemporary arts center|young adult lab: ornaments": {
+   "show": false
+  },
+  "aronoff center|tickets & events|rocky mountain high experience®: john denver christmas rocky mountain high experience®: john denver christmas": {
+   "title": "Rocky Mountain High Experience: John Denver Christmas",
+   "cat": "music"
+  },
+  "blue note harrison|struggle jennings returns tothe blue note friday december 18!": {
+   "title": "Struggle Jennings"
+  },
+  "the lawrenceburg event center|blue öyster cult": {
+   "show": true,
+   "cat": "music"
+  },
+  "the woodward theater|kpop club night": {
+   "show": false
   }
  }
 }
