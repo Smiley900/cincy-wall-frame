@@ -240,6 +240,18 @@
   },
   "the woodward theater|kpop club night": {
    "show": false
+  },
+  "music hall|the nutcracker": {
+   "cat": "theater"
+  },
+  "ccm|ccm prep: fall youth ballet": {
+   "cat": "theater"
+  },
+  "contemporary arts center|why?, mol sullivan": {
+   "cat": "music"
+  },
+  "krohn conservatory|pat kelly & mike sharfe": {
+   "cat": "music"
   }
  }
 }
