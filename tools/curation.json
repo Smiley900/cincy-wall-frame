@@ -268,6 +268,13 @@
   "st. catharine of siena catholic church|mid-winter songs - cincinnati camerata": {
    "show": true,
    "cat": "music"
+  },
+  "rabbit hash general store|rabbit hash christmas parade": {
+   "show": true,
+   "cat": "holiday"
+  },
+  "the carnegie|christmas with no promises": {
+   "cat": "music"
   }
  }
 }
