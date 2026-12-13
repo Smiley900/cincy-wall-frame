@@ -252,6 +252,22 @@
   },
   "krohn conservatory|pat kelly & mike sharfe": {
    "cat": "music"
+  },
+  "fabled brew works|book signing with local author j.d. laubach": {
+   "cat": "other"
+  },
+  "the redmoor|soulful christmas holiday music experience": {
+   "show": false
+  },
+  "element eatery|cincy hikes madisonville urban hike": {
+   "cat": "other"
+  },
+  "arnold's bar and grill|the naughty list w/ otr improv. get tickets at otrimprov.com": {
+   "title": "The Naughty List w/ OTR Improv"
+  },
+  "st. catharine of siena catholic church|mid-winter songs - cincinnati camerata": {
+   "show": true,
+   "cat": "music"
   }
  }
 }
