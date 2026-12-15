@@ -275,6 +275,19 @@
   },
   "the carnegie|christmas with no promises": {
    "cat": "music"
+  },
+  "collection 21|a vintage car christmas + model train show": {
+   "cat": "holiday"
+  },
+  "collection 21|a vintage car christmas + model trains & dulcimer performance": {
+   "cat": "holiday"
+  },
+  "transform cincy|winter solstice bonfire": {
+   "cat": "holiday"
+  },
+  "roebling books & coffee newport|open queer crafting - existential crisis craft": {
+   "show": false,
+   "cat": "other"
   }
  }
 }
