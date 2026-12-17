@@ -288,6 +288,28 @@
   "roebling books & coffee newport|open queer crafting - existential crisis craft": {
    "show": false,
    "cat": "other"
+  },
+  "knox presbyterian church|christmas with no promises": {
+   "show": true,
+   "cat": "music"
+  },
+  "the harth room|justin dawson’s “charlie brown christmas show”": {
+   "show": true,
+   "cat": "music"
+  },
+  "armstrong conference center|trombone christmas concert: bones of cincinnatus": {
+   "show": true,
+   "cat": "music"
+  },
+  "la bamba|young heirlooms family friendly christmas show w/ weedbloom, annie d": {
+   "show": true,
+   "cat": "music"
+  },
+  "the southgate house revival - revival room|cincinnati noir ft. dj revelator, dj_impossible, dj perrydreadful": {
+   "show": false
+  },
+  "the andrew j brady music center|derek hough": {
+   "cat": "theater"
   }
  }
 }
