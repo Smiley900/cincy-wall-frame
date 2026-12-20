@@ -328,6 +328,16 @@
   },
   "radio artifact|seasonal depression feat. oezys, temple witch, lo, the loyal conscripts": {
    "show": false
+  },
+  "fountain square|black wonderland presents: black winterhaus 2nd annual hot cocoa party": {
+   "cat": "holiday"
+  },
+  "the green door|the green pen: a literary open mic night": {
+   "show": false,
+   "cat": "other"
+  },
+  "cincinnati observatory|deconstructing history": {
+   "cat": "other"
   }
  }
 }
