@@ -338,6 +338,24 @@
   },
   "cincinnati observatory|deconstructing history": {
    "cat": "other"
+  },
+  "cincinnati animal care|low-cost vaccine clinic": {
+   "show": false,
+   "cat": "other"
+  },
+  "northern row brewery|hidden brewery caverns tour with beer tasting": {
+   "cat": "other"
+  },
+  "homemakers bar|midwestern lesbian presents vision board night": {
+   "show": false,
+   "cat": "other"
+  },
+  "fretboard brewing|milhaus reunion concert for charity": {
+   "show": true,
+   "cat": "music"
+  },
+  "heritage bank center|harlem globetrotters: rivalry tou": {
+   "cat": "family"
   }
  }
 }
