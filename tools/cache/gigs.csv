@@ -1,7 +1,4 @@
 date,artist,event,venue,city,genre,tier,festival,source
-2026-12-21,Daniel Bennett and the Dirty Shirleys,Cincinnati Christkindlmarkt,Smale Riverfront Park (Christkindlmarkt),"Cincinnati, OH",Rock / holiday,FREE,Y,https://cincinnatichristkindlmarkt.com/events/list/?shortcode=2a1d887f
-2026-12-21,"Fish and Wildlife, Millie Kaye, Matthew Wallenhorst",,The Comet,"Cincinnati, OH",Indie / folk,FREE,N,https://cometbar.com/event/live-music-fish-and-wildlife-millie-kaye-matthew-wallenhorst/
-2026-12-21,Joseph Fulton,,Tin Roof Cincy,"Cincinnati, OH",Acoustic covers,FREE,N,https://tinroofcincinnati.com/calendar/
 2026-12-22,Jacob Perez,Jacob Perez Residency,The Comet,"Cincinnati, OH",Indie,FREE,N,https://cometbar.com/event/live-music-jacob-perez-residency/2026-12-22/
 2026-12-22,Kristina Orbakaite,Kristina Orbakaite's Grand Christmas Concert,Memorial Hall OTR,"Cincinnati, OH",Pop (Russian),PAID,N,https://www.memorialhallotr.com/cincinnati-shows/
 2026-12-22,The Closers,Cincinnati Christkindlmarkt,Smale Riverfront Park (Christkindlmarkt),"Cincinnati, OH",Country covers / holiday,FREE,Y,https://cincinnatichristkindlmarkt.com/events/list/?shortcode=2a1d887f
@@ -60,10 +57,10 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-01-05,Preston Charles,,Arnold's Bar and Grill,"Cincinnati, OH",Loop violin,FREE,N,https://www.arnoldsbarandgrill.com/music
 2027-01-06,Graceless Minds w/ Sam Farese,Graceless Minds Artist in Residency,MOTR Pub,"Cincinnati, OH",Indie rock,FREE,N,https://www.motrpub.com/shows/graceless-minds-artist-residency-w-sam-farese
 2027-01-06,"Matt Crain, Betsy Smith, Tim Reisert",,The Comet,"Cincinnati, OH",Live music,FREE,N,https://cometbar.com/event/live-music-matt-crain-betsy-smith-tim-reisert/
-2027-01-06,OLEA ensemble,,The Comet,"Cincinnati, OH",Live music,FREE,N,https://cometbar.com/event/live-music-olea-ensemble/
 2027-01-06,Sean Geil and Friends,,Mansion Hill Tavern,"Newport, KY",Blues / rock,FREE,N,https://mansionhilltavern.com/shows
 2027-01-07,Dravin & The Ravens,,Urban Artifact (Radio Artifact Studio),"Cincinnati, OH",Live music,FREE,N,https://ratio.fm/venue/urban-artifact
 2027-01-07,John Ford Blues Society,,Mansion Hill Tavern,"Newport, KY",Blues / rock,FREE,N,https://mansionhilltavern.com/shows
+2027-01-07,OLEA ensemble,,The Comet,"Cincinnati, OH",Live music,FREE,N,https://cometbar.com/event/live-music-olea-ensemble/
 2027-01-07,Slug Rug w/ Mystery Carol,,MOTR Pub,"Cincinnati, OH",Indie rock,PAID,N,https://www.motrpub.com/shows/slug-rug-bloomington-w-mystery-carol
 2027-01-07,"Sylmar, In the Pines, Plum Wild",,Northside Tavern,"Cincinnati, OH",Indie rock,FREE,N,https://www.northsidetav.com/events/sylmar-in-the-pines-plum-wild
 2027-01-07,Xander Wells,,Arnold's Bar and Grill,"Cincinnati, OH",Americana,FREE,N,https://www.arnoldsbarandgrill.com/music
@@ -77,7 +74,7 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-01-08,Meaghan Richardson,Live Music at Winterhaus,Fountain Square (Winterhaus),"Cincinnati, OH",Live music,FREE,N,https://myfountainsquare.com/series/live-music-at-winterhaus-26/
 2027-01-08,"The Jared Presley Experience, Cheaper Than Therapy",,Stanley's Pub,"Cincinnati, OH",Rock / jam,PAID,N,https://cincymusic.com/shows/2027/01/the-jared-presley-experience-cheaper-than-therapy
 2027-01-08,The Ultimate Doors,,Ludlow Garage,"Cincinnati, OH",Tribute / classic rock,PAID,N,https://www.ludlowgaragecincinnati.com/calendar/?mon=1&yr=2027
-2027-01-08,"Water Balloon w/ Mind at Large, Hair of the Frog",,MOTR Pub,"Cincinnati, OH",Indie rock,FREE,N,https://www.motrpub.com/shows/water-balloon-w-mind-large-and-hair-frog
+2027-01-08,"Water Balloon w/ Mind at Large, Hair of the Frog",,MOTR Pub,"Cincinnati, OH",Indie rock,PAID,N,https://www.motrpub.com/shows/water-balloon-w-mind-large-and-hair-frog
 2027-01-08,Webb Wilder w/ Ethan Mills and The Low Downs,,Southgate House Revival (Sanctuary),"Newport, KY",Roots rock,PAID,N,https://www.southgatehouse.com/tm-event/webb-wilder/
 2027-01-09,"2-22s w/ Ever The True, Owls of Ohio",,Southgate House Revival (Sanctuary),"Newport, KY",Rock,PAID,N,https://www.southgatehouse.com/tm-event/2-22s-ever-the-true-owls-of-ohio/
 2027-01-09,Charlie Starr w/ Stevie Tombstone,Acoustic Tour 2027,Ludlow Garage,"Cincinnati, OH",Southern rock / acoustic,PAID,N,https://www.ludlowgaragecincinnati.com/calendar/?mon=1&yr=2027
@@ -94,7 +91,7 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-01-09,Warped Revival,,Bogart's,"Cincinnati, OH",Tribute / pop-punk covers,PAID,N,https://www.bogarts.com/shows
 2027-01-09,"Yokefellow, Andrew Gabbard, Rainbow Valley",,Northside Tavern,"Cincinnati, OH",Indie rock,FREE,N,https://www.northsidetav.com/events/yokefellow-andrew-gabbard-rainbow-valley
 2027-01-10,Charlie Starr w/ Stevie Tombstone,Acoustic Tour 2027 (second night),Ludlow Garage,"Cincinnati, OH",Southern rock / acoustic,PAID,N,https://www.ludlowgaragecincinnati.com/calendar/?mon=1&yr=2027
-2027-01-10,Dusty Bryant w/ Seth Weber,,MOTR Pub,"Cincinnati, OH",Americana,FREE,N,https://www.motrpub.com/shows/dusty-bryant-w-seth-weber
+2027-01-10,Dusty Bryant w/ Seth Weber,,MOTR Pub,"Cincinnati, OH",Americana,FREE,N,https://www.motrpub.com/shows/dusty-bryant-w-seth-weber-film-inside-llewyn-davis
 2027-01-10,"Get Wrecked, Bandages, Domestic Live",Brunch Hardcore Show,The Comet,"Cincinnati, OH",Hardcore punk,FREE,N,https://cometbar.com/event/live-music-brunch-hardcore-show-get-wrecked-bandages-domestic-live/
 2027-01-10,Shot30,,Tin Roof Cincy,"Cincinnati, OH",Cover band,FREE,N,https://tinroofcincinnati.com/calendar/
 2027-01-11,Joseph Fulton,,Tin Roof Cincy,"Cincinnati, OH",Acoustic covers,FREE,N,https://tinroofcincinnati.com/calendar/
@@ -114,7 +111,7 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-01-15,Super Nash Bros,,Tin Roof Cincy,"Cincinnati, OH",Party / cover band,FREE,N,https://tinroofcincinnati.com/calendar/
 2027-01-15,Tyler Moore,,Tin Roof Cincy,"Cincinnati, OH",Party / cover band,FREE,N,https://tinroofcincinnati.com/calendar/
 2027-01-15,Willie Phoenix and the Soul Underground,,Mansion Hill Tavern,"Newport, KY",Blues / rock,FREE,N,https://mansionhilltavern.com/shows
-2027-01-16,Atlas Stone,,MOTR Pub,"Cincinnati, OH",Rock,PAID,N,https://www.motrpub.com/shows/atlas-stone
+2027-01-16,"Atlas Stone w/ Mariana, Deadwurm",,MOTR Pub,"Cincinnati, OH",Rock,PAID,N,https://www.motrpub.com/shows/atlas-stone-w-mariana-and-deadwurm
 2027-01-16,Chelsea Gibson,,Lori's Roadhouse,"West Chester, OH",Country,PAID,N,https://lrhlive.com/schedule
 2027-01-16,"Dead Centric w/ I Dig Pig, Ramble On Bros",Grateful Ball: All the Years Combined,Southgate House Revival (Sanctuary),"Newport, KY",Tribute / Grateful Dead,PAID,N,https://www.southgatehouse.com/tm-event/grateful-ball-all-the-years-combined-dead-centric-with-i-dig-pig-and-ramble-on-bros/
 2027-01-16,Elvis Tribute Artist Spectacular,,Aronoff Center (Procter & Gamble Hall),"Cincinnati, OH",Tribute / rock and roll,PAID,N,https://www.cincinnatiarts.org/events/detail/elvis-tribute-artist-spectacular-2
@@ -136,9 +133,9 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-01-19,Todd Lipscomb,,Arnold's Bar and Grill,"Cincinnati, OH",Americana,FREE,N,https://www.arnoldsbarandgrill.com/music
 2027-01-20,Graceless Minds w/ Chad Price,Graceless Minds Artist in Residency,MOTR Pub,"Cincinnati, OH",Indie rock,FREE,N,https://www.motrpub.com/shows/graceless-minds-artist-residency-w-chad-price
 2027-01-20,"Mariee Siou, Rae Fisher",,Northside Tavern,"Cincinnati, OH",Folk,FREE,N,https://www.northsidetav.com/events/mariee-siou-rae-fisher
-2027-01-21,Bootjack Aaron Thomas w/ Poor Little Critters,,MOTR Pub,"Cincinnati, OH",Americana,PAID,N,https://www.motrpub.com/shows/bootjack-aaron-thomas-w-poor-little-critters
 2027-01-21,Deej,,Arnold's Bar and Grill,"Cincinnati, OH",Americana,FREE,N,https://www.arnoldsbarandgrill.com/music
 2027-01-21,Farm Cat,,Mansion Hill Tavern,"Newport, KY",Blues / rock,FREE,N,https://mansionhilltavern.com/shows
+2027-01-21,Poor Little Critters w/ Bootjack Aaron Thomas,,MOTR Pub,"Cincinnati, OH",Americana,PAID,N,https://www.motrpub.com/shows/poor-little-critters-w-bootjack-aaron-thomas
 2027-01-21,Yeti Set Go,,Urban Artifact (Radio Artifact Studio),"Cincinnati, OH",Rock,FREE,N,https://ratio.fm/venue/urban-artifact
 2027-01-22,A1A,The Official and Original Jimmy Buffett Tribute Show,Ludlow Garage,"Cincinnati, OH",Tribute / trop rock,PAID,N,https://www.ludlowgaragecincinnati.com/calendar/?mon=1&yr=2027
 2027-01-22,Aaron Hedrick,Live Music at Winterhaus,Fountain Square (Winterhaus),"Cincinnati, OH",Live music,FREE,N,https://myfountainsquare.com/series/live-music-at-winterhaus-26/
@@ -217,7 +214,7 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-02-05,Daniel Chimusoro,Live Music at Winterhaus,Fountain Square (Winterhaus),"Cincinnati, OH",Live music,FREE,N,https://myfountainsquare.com/series/live-music-at-winterhaus-26/
 2027-02-05,Easton Corbin,,Lori's Roadhouse,"West Chester, OH",Country,PAID,N,https://lrhlive.com/schedule
 2027-02-05,Ian Crawford w/ Noah Wotherspoon and Friends,,Mansion Hill Tavern,"Newport, KY",Blues / rock,FREE,N,https://mansionhilltavern.com/shows
-2027-02-05,Jon Spencer,,Woodward Theater,"Cincinnati, OH",Garage rock / blues punk,PAID,N,https://www.cincyticket.com/?venue=278
+2027-02-05,Jon Spencer w/ Cheater Slicks,,Woodward Theater,"Cincinnati, OH",Garage rock / blues punk,PAID,N,https://www.cincyticket.com/?venue=278
 2027-02-05,Kameron Marlowe,,Bogart's,"Cincinnati, OH",Country,PAID,N,https://www.bogarts.com/shows
 2027-02-05,Mary Kutter,,Southgate House Revival (Sanctuary),"Newport, KY",Country,PAID,N,https://www.southgatehouse.com/tm-event/mary-kutter/
 2027-02-05,Soul Pocket,Soul Pocket Dance Party,The Redmoor,"Cincinnati, OH",Soul / funk / dance,PAID,N,https://www.eventbrite.com/e/soul-pocket-dance-party-february-5-tickets-2005476329688
@@ -318,7 +315,7 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-03-02,Guster w/ Tyler Ballgame,,Taft Theatre,"Cincinnati, OH",Alternative rock,PAID,N,https://tafttheatre.org/
 2027-03-02,Preston Charles,,Arnold's Bar and Grill,"Cincinnati, OH",Loop violin,FREE,N,https://www.arnoldsbarandgrill.com/music
 2027-03-03,Toni Romiti,Live in Concert,Woodward Theater,"Cincinnati, OH",R&B,PAID,N,https://www.cincyticket.com/?venue=278
-2027-03-04,HOWLEY (of We Banjo 3),,Memorial Hall OTR,"Cincinnati, OH",Celtic / folk,PAID,N,https://www.memorialhallotr.com/cincinnati-shows/page/3/
+2027-03-04,HOWLEY (of We Banjo 3),,Memorial Hall OTR,"Cincinnati, OH",Celtic / folk,PAID,N,https://www.memorialhallotr.com/cincinnati-shows/page/2/
 2027-03-04,John Paul White,,Woodward Theater,"Cincinnati, OH",Americana / folk,PAID,N,https://www.cincyticket.com/?venue=278
 2027-03-04,LSDREAM w/ Vincent Antone,,MegaCorp Pavilion,"Newport, KY",Electronic / bass,PAID,N,https://www.jambase.com/venue/megacorp-pavilion
 2027-03-04,Marc & Ted Broussard,,Ludlow Garage,"Cincinnati, OH",Soul / roots rock,PAID,N,https://www.ludlowgaragecincinnati.com/calendar/?mon=3&yr=2027
@@ -381,3 +378,5 @@ date,artist,event,venue,city,genre,tier,festival,source
 2027-03-21,Howie Day,,Ludlow Garage,"Cincinnati, OH",Singer-songwriter,PAID,N,https://www.ludlowgaragecincinnati.com/calendar/?mon=3&yr=2027
 2027-03-21,Public Image Ltd w/ Plague Vendor,This Is Not The Last Tour,Bogart's,"Cincinnati, OH",Post-punk,PAID,N,https://www.bogarts.com/shows
 2027-03-21,The Dollyrots w/ Leggy,Celebrating the New Album + 20 Years of Because I Am Awesome,Southgate House Revival (Sanctuary),"Newport, KY",Pop punk,PAID,N,https://www.southgatehouse.com/tm-event/the-dollyrots-celebrating-the-new-album-20-years-of-because-i-am-awesome-w-leggy/
+2027-03-22,Spherical Agenda,Giants of Jazz at the Memo: An Evening with Spherical Agenda,Memorial Hall OTR,"Cincinnati, OH",Jazz fusion,PAID,N,https://www.memorialhallotr.com/cincinnati-shows/page/3/
+2027-03-22,"The Toasters w/ Whiskey Brisket, Mr. Scientist",46 Years In Ska,Southgate House Revival (Sanctuary),"Newport, KY",Ska,PAID,N,https://www.southgatehouse.com/tm-event/the-toasters-46-years-in-ska-with-whiskey-brisket-mr-scientist/
