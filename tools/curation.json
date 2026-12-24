@@ -374,6 +374,12 @@
   },
   "northside tavern|nerdlesque burlesque presents unbirthday party": {
    "cat": "theater"
+  },
+  "the green door|tarot tuesdays - sip your fate": {
+   "cat": "other"
+  },
+  "rhinegeist|the midnight court: a rhinegeist new year's eve experience": {
+   "show": true
   }
  }
 }
