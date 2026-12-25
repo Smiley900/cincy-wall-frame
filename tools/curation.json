@@ -389,6 +389,12 @@
   },
   "radio artifact|pillager's eve: a pirates & vikings new year's eve": {
    "show": false
+  },
+  "clifton comedy theatre|the character gauntlet: rachel vs the world": {
+   "cat": "comedy"
+  },
+  "clifton comedy theatre|late night snack comedy show": {
+   "cat": "comedy"
   }
  }
 }
