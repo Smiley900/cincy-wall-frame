@@ -446,6 +446,22 @@
   },
   "clifton cultural arts center|after school dance": {
    "cat": "family"
+  },
+  "redroum|we're partied out w/ dj arie": {
+   "show": false
+  },
+  "nostalgia wine & jazz lounge|sunday groove with dj nova": {
+   "show": false
+  },
+  "nostalgia wine & jazz lounge|late night r&b lounge - live dj": {
+   "show": false
+  },
+  "the green door|the green pen: literary open mic": {
+   "show": false,
+   "cat": "other"
+  },
+  "clifton cultural arts center|sketching at the art museum": {
+   "cat": "art"
   }
  }
 }
