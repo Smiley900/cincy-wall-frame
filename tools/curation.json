@@ -462,6 +462,10 @@
   },
   "clifton cultural arts center|sketching at the art museum": {
    "cat": "art"
+  },
+  "weavers guild of greater cincinnati|abstract embroidery": {
+   "show": false,
+   "cat": "other"
   }
  }
 }
