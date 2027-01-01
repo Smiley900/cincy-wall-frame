@@ -476,6 +476,16 @@
   },
   "redtree coffee & art|wanna be an artist: art show by nich": {
    "cat": "art"
+  },
+  "stanley's pub|jjb": {
+   "show": false
+  },
+  "radio artifact|dravin & the ravens": {
+   "show": false
+  },
+  "clifton comedy theatre|stacked: all star comedy show": {
+   "show": true,
+   "cat": "comedy"
   }
  }
 }
