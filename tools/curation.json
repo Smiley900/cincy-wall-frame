@@ -466,6 +466,16 @@
   "weavers guild of greater cincinnati|abstract embroidery": {
    "show": false,
    "cat": "other"
+  },
+  "kennedy heights arts center|tudo é som: the music of hermeto pascoal": {
+   "show": true,
+   "cat": "music"
+  },
+  "spring grove cemetery & arboretum|spring grove nature walk / evergreen trees": {
+   "cat": "other"
+  },
+  "redtree coffee & art|wanna be an artist: art show by nich": {
+   "cat": "art"
   }
  }
 }
