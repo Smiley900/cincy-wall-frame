@@ -486,6 +486,24 @@
   "clifton comedy theatre|stacked: all star comedy show": {
    "show": true,
    "cat": "comedy"
+  },
+  "mt. washington presbyterian church|pbj presents: a royal renaissance (mt. washington)": {
+   "cat": "family"
+  },
+  "caldwell nature preserve|maple 101 do-it-yourself backyard maple tapping": {
+   "show": false,
+   "cat": "other"
+  },
+  "fountain square|paint & sip": {
+   "show": false,
+   "cat": "other"
+  },
+  "kenton county public library|5th día de reyes festival": {
+   "show": true,
+   "cat": "holiday"
+  },
+  "cappy's taproom & bottle shop|loveland high school girls lacrosse fundraiser": {
+   "cat": "other"
   }
  }
 }
